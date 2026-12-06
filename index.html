@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>House of Nyx</title>
+<meta name="description" content="Discover House of Nyx, a South African fashion house creating conceptual collections, made-to-order garments and selected archive rentals.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="hdr" id="hdr">
+  <div class="l">
+    <button class="menubtn" id="menuOpen" aria-label="Open menu">Menu</button>
+    <nav aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#made-to-order">Made to Order</a>
+      <a href="#rentals">Rentals</a>
+    </nav>
+  </div>
+  <a class="mark" href="#home">HOUSE OF NYX</a>
+  <div class="r">
+    <nav aria-label="Enquiries">
+      <a href="#bespoke">Bespoke</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="bagbtn" id="bagOpen" aria-label="Open your order request">Request<b id="bagCount">0</b></button>
+  </div>
+</header>
+
+<div class="drawer-menu" id="menu" aria-hidden="true">
+  <button class="icon x" id="menuClose" aria-label="Close menu">✕</button>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#made-to-order">Made to Order</a>
+  <a href="#rentals">Rentals</a>
+  <a href="#bespoke">Bespoke</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<main id="main">
+
+<!-- ============ HOME ============ -->
+<section class="page" data-page="home">
+  <div class="hero">
+    <img src="images/hero-sofa.jpg" alt="A model in a sculptural black House of Nyx coat with a beaded crown, seated on a green velvet sofa">
+    <div class="in">
+      <p class="sub">Independent South African fashion by Nawaal Joosub</p>
+      <h1>Made with intention. Remembered beyond the moment.</h1>
+      <p class="lead">House of Nyx brings together conceptual design, expressive silhouettes and considered craftsmanship. Discover runway collections, garments made to order and selected pieces from the archive available to rent.</p>
+      <div class="btns">
+        <a class="btn fill" href="#gallery">Explore the Collections</a>
+        <a class="btn" href="#made-to-order">Shop Made to Order</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="band">
+    <div class="wrap split">
+      <figure>
+        <img src="images/house-sofa-close.jpg" alt="Close view of a black organza coat with a textured ivory lapel" loading="lazy">
+        <figcaption><span>Vestige</span><span>SS25</span></figcaption>
+      </figure>
+      <div>
+        <h2>The house</h2>
+        <p class="lead" style="margin-top:28px">House of Nyx approaches fashion as a form of exploration. Research, personal experience and questions about the world become starting points for clothing, developed through pattern cutting, material experimentation and the process of making.</p>
+        <p>The work moves between sculptural runway pieces and garments for a personal wardrobe, connected by originality, attention to construction and a clear creative point of view.</p>
+        <div class="btns"><a class="btn" href="#about">About House of Nyx</a></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="band paper">
+    <div class="wrap">
+      <h2>Explore House of Nyx</h2>
+      <div class="cards">
+        <a class="card" href="#gallery">
+          <div class="im"><img src="images/vestige-runway-gown.jpg" alt="Vestige runway look: beaded bodice over a gathered black skirt" loading="lazy"></div>
+          <h3>Collections</h3>
+          <p>Discover the ideas, garments and details behind each collection and special project.</p>
+          <span class="tlink">View the Gallery</span>
+        </a>
+        <a class="card" href="#made-to-order">
+          <div class="im"><img src="images/portrait-beaded.jpg" alt="Portrait in a beaded House of Nyx bodice" loading="lazy"></div>
+          <h3>Made to order</h3>
+          <p>Selected House of Nyx designs, produced in response to your order.</p>
+          <span class="tlink">Explore Made to Order</span>
+        </a>
+        <a class="card" href="#rentals">
+          <div class="im"><img src="images/inheritance-01.jpg" alt="Inheritance runway look: a black strapless column dress" loading="lazy"></div>
+          <h3>Archive rentals</h3>
+          <p>Wear selected runway and archive pieces for an occasion, editorial or creative production.</p>
+          <span class="tlink">Explore Rentals</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="band">
+    <div class="wrap split">
+      <div>
+        <h2>Behind the work</h2>
+        <p class="lead" style="margin-top:28px">Founded by South African designer Nawaal Joosub, House of Nyx is shaped by a love of avant-garde fashion, patternmaking and the possibilities of construction.</p>
+        <p class="quote" style="margin:32px 0">From the first sketch to the final fitting, making is part of the thinking.</p>
+        <a class="btn" href="#about-designer">Meet the Designer</a>
+      </div>
+      <div>
+        <h3 style="margin-bottom:20px">Recognition</h3>
+        <ul class="rec">
+          <li><div><b>Winner</b><span>SA Fashion Week Student Competition</span></div><time>2025</time></li>
+          <li><div><b>Graduate Fashion Week International Catwalk</b><span>London</span></div><time>2026</time></li>
+          <li><div><b>Best Creativity Award</b><span>Pierre Cardin Young Designers Award World Tour</span></div><time>2026</time></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="band mail">
+    <img src="images/portrait-night.jpg" alt="" loading="lazy">
+    <div class="wrap">
+      <h2>Stay close to the house</h2>
+      <p class="lead" style="margin-top:20px">Receive collection releases, studio updates and news about available pieces.</p>
+      <form id="mailForm" novalidate>
+        <div class="inl">
+          <label class="sr" for="mailEmail">Email address</label>
+          <input type="email" id="mailEmail" placeholder="Email address" required>
+          <button type="submit">Subscribe</button>
+        </div>
+        <p class="err" id="mailErr"></p>
+        <p class="small">By subscribing, you agree to receive emails from House of Nyx. You can unsubscribe at any time.</p>
+      </form>
+      <div class="ok" id="mailOk"><p style="margin:0">Thank you for subscribing. You'll hear from the house when there is news to share.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="page" data-page="about">
+  <div class="ph">
+    <div class="wrap">
+      <h1>A South African fashion house shaped by ideas and craft</h1>
+      <p class="lead">House of Nyx is an independent fashion brand founded by designer Nawaal Joosub. Its practice brings together conceptual research, personal reflection and technical experimentation to create clothing with a distinct identity.</p>
+    </div>
+  </div>
+  <div class="band">
+    <div class="wrap split">
+      <figure>
+        <img src="images/vestige-runway-wide.jpg" alt="Vestige runway finale" style="aspect-ratio:3/2" loading="lazy">
+        <figcaption><span>Vestige on the runway</span><span>SS25</span></figcaption>
+      </figure>
+      <div>
+        <p class="lead">Each collection begins with its own questions. These may concern memory, mortality, transformation, intimacy or the ways we understand ourselves and the world around us. Silhouette, fabric, surface and construction become ways of exploring those questions.</p>
+        <p>The house's work spans couture, made-to-order garments and selected archive rentals. Across these forms, the approach remains rooted in originality, careful making and the relationship between a garment and its wearer.</p>
+      </div>
+    </div>
+  </div>
+  <div class="band night2">
+    <div class="wrap split rev">
+      <figure>
+        <img src="images/portrait-night.jpg" alt="A face half in shadow, lit against a black brick wall" loading="lazy">
+      </figure>
+      <div>
+        <h2>The name</h2>
+        <p class="lead" style="margin-top:28px">Nyx takes her name from the Greek goddess of the night. For House of Nyx, night represents introspection, imagination and the inner experiences that often remain unseen.</p>
+        <p>It is a space for thought, honesty and possibility. That inward attention informs the work, while leaving room for many different stories to emerge.</p>
+      </div>
+    </div>
+  </div>
+  <div class="band paper">
+    <div class="wrap">
+      <h2>Our approach</h2>
+      <div class="grid2">
+        <div><h3>Originality</h3><p>The work begins with research and an individual point of view. Each collection creates space to experiment with form, material and the possibilities of dress.</p></div>
+        <div><h3>Craftsmanship</h3><p>Patternmaking and construction are central to the design process. Proportion, fit, structure and finishing receive the same consideration as the initial idea.</p></div>
+        <div><h3>Thoughtful production</h3><p>Made-to-order production helps the house limit unnecessary stock. Reworking existing materials and finding inventive uses for available resources also form part of the practice.</p></div>
+        <div><h3>Lasting value</h3><p>House of Nyx values clothing that people choose to keep, care for and wear again. This means considering how a garment is made and the personal significance it may acquire.</p></div>
+      </div>
+    </div>
+  </div>
+  <div class="band" id="about-designer">
+    <div class="wrap split">
+      <div>
+        <h2>Nawaal Joosub</h2>
+        <p style="color:var(--gold);margin-top:12px">Founder and Creative Director</p>
+        <ul class="rec" style="margin-top:36px">
+          <li><div><b>BA Fashion Design, with distinction</b><span>STADIO School of Fashion</span></div><time></time></li>
+          <li><div><b>Winner</b><span>SA Fashion Week Student Competition</span></div><time>2025</time></li>
+          <li><div><b>Graduate Fashion Week International Catwalk</b><span>London</span></div><time>2026</time></li>
+          <li><div><b>Best Creativity Award</b><span>Pierre Cardin Young Designers Award World Tour</span></div><time>2026</time></li>
+        </ul>
+      </div>
+      <div>
+        <p class="lead">Nawaal Joosub is a South African fashion designer whose practice combines conceptual thinking with a particular love of patternmaking and problem-solving.</p>
+        <p>She completed her BA in Fashion Design at STADIO School of Fashion with distinction. Her experience includes a Woolworths design internship, winning the 2025 SA Fashion Week Student Competition and presenting her work at the Graduate Fashion Week International Catwalk in London in 2026.</p>
+        <p>In 2026, she received the Best Creativity Award at the Pierre Cardin Young Designers Award World Tour.</p>
+        <p>Through House of Nyx, Nawaal explores the relationship between clothing, artistic expression and lived experience. Her work is informed by an interest in avant-garde fashion and a commitment to developing her own voice within South African design.</p>
+        <div class="btns"><a class="btn" href="#gallery">Explore the Collections</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALLERY INDEX ============ -->
+<section class="page" data-page="gallery">
+  <div class="ph">
+    <div class="wrap">
+      <h1>Collections and special projects</h1>
+      <p class="lead">Explore the House of Nyx archive through complete looks, close-up details and the ideas behind the work.</p>
+    </div>
+  </div>
+  <div class="band">
+    <div class="wrap">
+      <div class="ghead"><h2>Collections</h2><span class="small">2 collections</span></div>
+      <div class="gi">
+        <a href="#vestige"><div class="im"><img src="images/vestige-runway-gown.jpg" alt="Vestige look" loading="lazy"></div><div class="meta"><h3>Vestige</h3><span>SS25</span></div></a>
+        <a href="#inheritance"><div class="im"><img src="images/inheritance-02.jpg" alt="Inheritance: Still Rooms look" loading="lazy"></div><div class="meta"><h3>Inheritance: Still Rooms</h3><span>SS26</span></div></a>
+      </div>
+      <div class="ghead"><h2>Special projects</h2><span class="small">2 projects</span></div>
+      <div class="gi">
+        <a href="#white-shirt"><div class="im"><img src="images/white-shirt-glass.jpg" alt="SAFW White Shirt look" loading="lazy"></div><div class="meta"><h3>SAFW White Shirt</h3><span>2025</span></div></a>
+        <a href="#reworked-denim"><div class="im"><div class="type"><p class="quote">Existing material. New possibilities.</p></div></div><div class="meta"><h3>Reworked Levi's Denim</h3><span>STADIO</span></div></a>
+      </div>
+    </div>
+  </div>
+  <div class="band paper">
+    <div class="wrap split">
+      <div>
+        <h2>Enquire about a piece</h2>
+      </div>
+      <div>
+        <p class="lead">Interested in wearing something from the gallery? Contact the studio about made-to-order availability or archive rentals, quoting the collection and look number.</p>
+        <div class="btns"><a class="btn fill" href="#contact" data-enq="General">Enquire About a Look</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ COLLECTION / PROJECT VIEWS (rendered from data in app.js) ============ -->
+<section class="page" data-page="collection">
+  <div class="band" style="padding-top:clamp(120px,14vw,170px)">
+    <div class="wrap" id="colView"></div>
+  </div>
+</section>
+
+<!-- ============ MADE TO ORDER ============ -->
+<section class="page" data-page="made-to-order">
+  <div class="ph">
+    <div class="wrap">
+      <h1>Selected designs, made on request</h1>
+      <div>
+        <p class="lead">Explore four House of Nyx pieces: a corset, a dress, a skirt and a jacket. Each garment is made following confirmation of your order.</p>
+        <p style="margin-top:14px">Select your piece and submit an order request. The studio will confirm sizing, available options, production time and payment details before work begins.</p>
+      </div>
+    </div>
+  </div>
+  <div class="band paper">
+    <div class="wrap">
+      <div class="prods" id="prods"></div>
+      <p class="small" style="margin-top:28px">Garment names, prices, descriptions, fabrics and imagery shown here are placeholders until the studio supplies the final details.</p>
+    </div>
+  </div>
+  <div class="band">
+    <div class="wrap">
+      <h2>Ordering your piece</h2>
+      <div class="steps">
+        <div><h3>Choose your piece</h3><p>Browse the four designs, view the displayed price and select Request to Order.</p></div>
+        <div><h3>Share your details</h3><p>Tell us your size, preferred available options, location and any date you need the garment for.</p></div>
+        <div><h3>Confirm your order</h3><p>The studio will confirm sizing, availability, production time, payment and delivery details.</p></div>
+        <div><h3>Your garment is made</h3><p>Once the order and required payment are confirmed, your piece enters production.</p></div>
+      </div>
+      <p class="note">Ordering for a particular occasion? Please include your required date so the studio can confirm whether it can be accommodated.</p>
+    </div>
+  </div>
+  <div class="band paper" id="order-form">
+    <div class="wrap formwrap">
+      <div>
+        <h2>Request to order</h2>
+        <p class="lead" style="margin-top:20px">Tell us which piece you would like to order and share the details below.</p>
+        <h3 style="font-size:20px;margin:32px 0 12px">Your selection</h3>
+        <div id="chosen"></div>
+      </div>
+      <div>
+        <form id="orderForm" novalidate>
+          <div class="row">
+            <div class="f"><label for="o-name">Name <i>*</i></label><input type="text" id="o-name" required autocomplete="name"></div>
+            <div class="f"><label for="o-email">Email address <i>*</i></label><input type="email" id="o-email" required autocomplete="email"></div>
+            <div class="f"><label for="o-phone">Mobile / WhatsApp number <i>*</i></label><input type="tel" id="o-phone" required autocomplete="tel"></div>
+            <div class="f"><label for="o-size">Usual size <i>*</i></label><input type="text" id="o-size" required placeholder="e.g. UK 10, or bust / waist / hip"></div>
+            <div class="f full"><label for="o-garment">Garment name <i>*</i></label><input type="text" id="o-garment" required placeholder="Filled in from your selection"></div>
+            <div class="f"><label for="o-colour">Preferred available colour or option</label><input type="text" id="o-colour"></div>
+            <div class="f"><label for="o-date">Required date, if relevant</label><input type="date" id="o-date"></div>
+            <div class="f full"><label for="o-city">Delivery city and country <i>*</i></label><input type="text" id="o-city" required></div>
+            <div class="f full"><label for="o-info">Additional information</label><textarea id="o-info"></textarea></div>
+          </div>
+          <p class="err" id="orderErr"></p>
+          <button class="btn fill" type="submit">Submit Order Request</button>
+          <p class="fine">Submitting a request does not confirm an order. The studio will contact you to confirm availability and the next steps.</p>
+        </form>
+        <div class="ok" id="orderOk"><h3>Request received</h3><p style="margin:0">Thank you for your order request. We'll review your details and contact you to confirm the next steps.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RENTALS ============ -->
+<section class="page" data-page="rentals">
+  <div class="band" style="padding-top:clamp(130px,15vw,190px)">
+    <div class="wrap split">
+      <div>
+        <h1>Wear the archive</h1>
+        <p class="lead" style="margin-top:28px">Selected House of Nyx runway and archive garments are available to rent for special occasions, red carpets, editorials, performances and creative productions.</p>
+        <p>Rentals offer another way to experience the house's work, allowing existing pieces to be worn in new settings and become part of different stories.</p>
+        <p>Availability depends on the garment, your dates, fit and the intended use.</p>
+        <div class="btns"><a class="btn fill" href="#rental-form">Submit a Rental Enquiry</a></div>
+      </div>
+      <figure>
+        <img src="images/inheritance-05.jpg" alt="Inheritance runway look: black corseted top and sculpted skirt" loading="lazy">
+        <figcaption><span>Inheritance: Still Rooms</span><span>SS26</span></figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="band night2">
+    <div class="wrap">
+      <h2>How rentals work</h2>
+      <div class="steps three">
+        <div><h3>Choose a look</h3><p>Browse the gallery and note the collection and look you are interested in. You can also share your brief and ask the studio to suggest suitable pieces.</p></div>
+        <div><h3>Share your details</h3><p>Tell us about the occasion or project, your dates, location and sizing requirements.</p></div>
+        <div><h3>Arrange your rental</h3><p>The studio will confirm availability, fitting arrangements, pricing and the rental terms. Your booking is secured once the agreement and required payments are complete.</p></div>
+      </div>
+      <p class="note"><b style="font-weight:500">Finding the right piece.</b> Archive garments have existing measurements and construction details. The studio will advise on suitability and any fitting requirements before confirming a booking.</p>
+    </div>
+  </div>
+  <div class="band paper" id="rental-form">
+    <div class="wrap formwrap">
+      <div>
+        <h2>Rental enquiry</h2>
+        <p class="lead" style="margin-top:20px">Share your preferred look and dates, along with the details below.</p>
+        <div style="margin-top:48px;padding-top:28px;border-top:1px solid var(--rule-d)">
+          <h3>Rental assistance</h3>
+          <p style="margin-top:12px"><b style="font-weight:500">Not sure which look to choose?</b> Share the mood, dress code or creative direction for your occasion and the studio can recommend suitable archive pieces.</p>
+          <a class="btn" href="#contact" data-enq="Rental">Ask the Studio</a>
+        </div>
+      </div>
+      <div>
+        <form id="rentalForm" novalidate>
+          <div class="row">
+            <div class="f"><label for="r-name">Name <i>*</i></label><input type="text" id="r-name" required autocomplete="name"></div>
+            <div class="f"><label for="r-email">Email address <i>*</i></label><input type="email" id="r-email" required autocomplete="email"></div>
+            <div class="f"><label for="r-phone">Mobile / WhatsApp number <i>*</i></label><input type="tel" id="r-phone" required autocomplete="tel"></div>
+            <div class="f"><label for="r-company">Company or publication, if applicable</label><input type="text" id="r-company"></div>
+            <div class="f"><label for="r-occasion">Occasion or project <i>*</i></label><input type="text" id="r-occasion" required></div>
+            <div class="f"><label for="r-eventdate">Event or shoot date</label><input type="date" id="r-eventdate"></div>
+            <div class="f"><label for="r-dates">Requested rental dates <i>*</i></label><input type="text" id="r-dates" required placeholder="e.g. 12 to 15 March"></div>
+            <div class="f"><label for="r-city">City <i>*</i></label><input type="text" id="r-city" required></div>
+            <div class="f full"><label for="r-look">Preferred garment, collection or look</label><input type="text" id="r-look" placeholder="e.g. Vestige, Look 01"></div>
+            <div class="f full"><label for="r-size">Usual size and relevant measurements</label><input type="text" id="r-size"></div>
+            <div class="f full"><label for="r-brief">Brief or styling notes</label><textarea id="r-brief"></textarea></div>
+            <div class="f full"><label for="r-files">Reference images or moodboard, optional</label><input type="file" id="r-files" multiple accept="image/*,.pdf"></div>
+          </div>
+          <p class="err" id="rentalErr"></p>
+          <button class="btn fill" type="submit">Submit Rental Enquiry</button>
+          <p class="fine">Submitting an enquiry does not reserve a garment. All rentals require confirmation from the studio.</p>
+        </form>
+        <div class="ok" id="rentalOk"><h3>Enquiry received</h3><p style="margin:0">Thank you for your interest in the archive. We'll review your requested look and dates, then contact you about availability and the next steps.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BESPOKE ============ -->
+<section class="page" data-page="bespoke">
+  <div class="ph">
+    <div class="wrap">
+      <h1>Bespoke and custom couture</h1>
+      <p class="lead">A garment developed with you, from the first conversation to the final fitting. Bespoke commissions begin with your occasion, your ideas and the way you want to feel when you wear the piece.</p>
+    </div>
+  </div>
+  <div class="band">
+    <div class="wrap split">
+      <figure>
+        <img src="images/portrait-hand.jpg" alt="Portrait in a beaded bodice with a sculpted hand ornament" loading="lazy">
+        <figcaption><span>Detail</span><span>Vestige</span></figcaption>
+      </figure>
+      <div>
+        <h2>How a commission works</h2>
+        <div class="steps" style="grid-template-columns:1fr;margin-top:28px">
+          <div style="padding-left:0;border-left:0;border-bottom:1px solid var(--rule)"><h3>Share your idea</h3><p>Tell the studio about the occasion, your date, references and anything you already know you want.</p></div>
+          <div style="padding-left:0;border-left:0;border-bottom:1px solid var(--rule)"><h3>Consultation</h3><p>The studio will discuss direction, materials, fittings, timing and an estimate with you before any work begins.</p></div>
+          <div style="padding-left:0;border-left:0"><h3>Design, fittings and making</h3><p>Once the design and terms are agreed, your garment is developed through pattern cutting, toiles and fittings.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="band paper" id="bespoke-form">
+    <div class="wrap formwrap">
+      <div>
+        <h2>Bespoke enquiry</h2>
+        <p class="lead" style="margin-top:20px">The more you can tell us about your occasion and ideas, the better the first conversation will be.</p>
+        <p class="small" style="margin-top:24px">This page's copy is drafted for review: it was not in the original copy document.</p>
+      </div>
+      <div>
+        <form id="bespokeForm" novalidate>
+          <div class="row">
+            <div class="f"><label for="b-name">Name <i>*</i></label><input type="text" id="b-name" required autocomplete="name"></div>
+            <div class="f"><label for="b-email">Email address <i>*</i></label><input type="email" id="b-email" required autocomplete="email"></div>
+            <div class="f"><label for="b-phone">Mobile / WhatsApp number <i>*</i></label><input type="tel" id="b-phone" required autocomplete="tel"></div>
+            <div class="f"><label for="b-city">City and country <i>*</i></label><input type="text" id="b-city" required></div>
+            <div class="f"><label for="b-type">Type of garment</label>
+              <select id="b-type"><option>Not sure yet</option><option>Evening or occasion wear</option><option>Bridal or nikah</option><option>Red carpet or performance</option><option>Separates</option><option>Other</option></select></div>
+            <div class="f"><label for="b-date">Date you need it by</label><input type="date" id="b-date"></div>
+            <div class="f"><label for="b-occasion">Occasion</label><input type="text" id="b-occasion"></div>
+            <div class="f"><label for="b-budget">Budget range, optional</label><input type="text" id="b-budget" placeholder="In rand"></div>
+            <div class="f full"><label for="b-size">Usual size or measurements, if known</label><input type="text" id="b-size"></div>
+            <div class="f full"><label for="b-idea">Describe your idea <i>*</i></label><textarea id="b-idea" required placeholder="Silhouette, fabrics, colours, mood, anything you have in mind"></textarea></div>
+            <div class="f full"><label for="b-files">Inspiration images, optional</label><input type="file" id="b-files" multiple accept="image/*,.pdf"></div>
+          </div>
+          <p class="err" id="bespokeErr"></p>
+          <button class="btn fill" type="submit">Send Bespoke Enquiry</button>
+          <p class="fine">Sending an enquiry does not commit you to a commission. The studio will be in touch to arrange a consultation.</p>
+        </form>
+        <div class="ok" id="bespokeOk"><h3>Enquiry received</h3><p style="margin:0">Thank you for sharing your idea with House of Nyx. The studio will review it and contact you to arrange a first conversation.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="page" data-page="contact">
+  <div class="band" style="padding-top:clamp(130px,15vw,190px)">
+    <div class="wrap split">
+      <div>
+        <h1>Contact the studio</h1>
+        <p class="lead" style="margin-top:28px">For made-to-order enquiries, bespoke commissions, archive rentals, press, styling and collaborations, get in touch.</p>
+        <p class="cdet"><a href="mailto:studio@houseofnyx.com">studio@houseofnyx.com</a><br>Johannesburg, South Africa</p>
+        <p class="small">Fittings and studio visits are arranged by appointment.</p>
+      </div>
+      <figure>
+        <img src="images/white-shirt-studio.jpg" alt="The SAFW White Shirt worn against a glass block wall" loading="lazy">
+        <figcaption><span>SAFW White Shirt</span><span>2025</span></figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="band paper" id="contact-form">
+    <div class="wrap formwrap">
+      <div>
+        <h2>Send an enquiry</h2>
+        <p class="lead" style="margin-top:20px">Tell us a little about what you have in mind. If your enquiry relates to an event, shoot or deadline, please include the date.</p>
+      </div>
+      <div>
+        <form id="contactForm" novalidate>
+          <div class="row">
+            <div class="f"><label for="c-name">Name <i>*</i></label><input type="text" id="c-name" required autocomplete="name"></div>
+            <div class="f"><label for="c-email">Email address <i>*</i></label><input type="email" id="c-email" required autocomplete="email"></div>
+            <div class="f"><label for="c-phone">Mobile / WhatsApp number, optional</label><input type="tel" id="c-phone" autocomplete="tel"></div>
+            <div class="f"><label for="c-type">Enquiry type</label>
+              <select id="c-type"><option>Made to Order</option><option>Bespoke</option><option>Rental</option><option>Press and Styling</option><option>Collaboration</option><option selected>General</option></select></div>
+            <div class="f full"><label for="c-date">Relevant date, if applicable</label><input type="date" id="c-date"></div>
+            <div class="f full"><label for="c-msg">Message <i>*</i></label><textarea id="c-msg" required></textarea></div>
+          </div>
+          <p class="err" id="contactErr"></p>
+          <button class="btn fill" type="submit">Send Enquiry</button>
+        </form>
+        <div class="ok" id="contactOk"><h3>Message received</h3><p style="margin:0">Thank you for contacting House of Nyx. Your message has been received, and the studio will be in touch.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <div>
+      <a class="mark" href="#home">HOUSE OF NYX</a>
+      <p>Independent South African fashion.</p>
+      <p class="quote" style="font-size:22px;max-width:none">Made with intention. Remembered beyond the moment.</p>
+    </div>
+    <ul>
+      <li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#made-to-order">Made to Order</a></li><li><a href="#rentals">Rentals</a></li><li><a href="#bespoke">Bespoke</a></li><li><a href="#contact">Contact</a></li>
+    </ul>
+    <ul>
+      <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+      <li><a href="mailto:studio@houseofnyx.com">studio@houseofnyx.com</a></li>
+      <li>Johannesburg, South Africa</li>
+    </ul>
+    <div class="base"><span>© House of Nyx. All rights reserved.</span><span>Design preview: forms are not yet connected to an inbox.</span></div>
+  </div>
+</footer>
+
+<!-- request bag -->
+<div class="scrim" id="scrim"></div>
+<aside class="bag" id="bag" aria-label="Your order request" aria-hidden="true">
+  <header><h2>Your request</h2><button class="icon" id="bagClose" aria-label="Close">✕</button></header>
+  <div class="items" id="bagItems"></div>
+  <footer>
+    <p>No payment is taken online. Your selection goes to the studio as an order request, and they will confirm sizing, options, timing and payment with you.</p>
+    <a class="btn fill" href="#order-form" id="bagGo">Continue to Request Form</a>
+  </footer>
+</aside>
+
+<!-- lightbox -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Image viewer">
+  <div class="bar"><span id="lbCap"></span><button class="icon" id="lbClose" aria-label="Close">✕</button></div>
+  <div class="stage"><img id="lbImg" alt=""></div>
+  <div class="ctl"><button class="icon" id="lbPrev" aria-label="Previous image">←</button><button class="icon" id="lbNext" aria-label="Next image">→</button></div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
